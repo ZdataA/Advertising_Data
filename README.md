@@ -1,8 +1,8 @@
-# 🎯 Advertising Performance Dashboard | Data Analyst Project
+# Advertising Performance Dashboard
 
 ---
 
-## 🧠 Background & Overview
+##  Background & Overview
 
 Marketing teams often face challenges in identifying which **advertising channels** deliver the best **Return on Investment (ROI)**.  
 This project analyzes a **multi-channel advertising dataset** to evaluate the performance of platforms like **TV, Billboards, Google Ads, Social Media, Influencer Marketing, and Affiliate Marketing** — helping decision-makers allocate future budgets for **maximum efficiency**.
@@ -13,13 +13,13 @@ This project analyzes a **multi-channel advertising dataset** to evaluate the pe
 - Identify which campaigns are most cost-effective  
 
 **Tools Used:**  
-📊 Excel (Data Cleaning & Prep)  
-🧩 Tableau (Dashboard Visualization)  
-🧮 SQL (Exploratory Checks)
+Excel (Data Cleaning & Prep)  
+Tableau (Dashboard Visualization)  
+SQL (Exploratory Checks)
 
 ---
 
-## 🧾 Data Structure Overview
+## Data Structure Overview
 
 | Column | Description |
 |--------|--------------|
@@ -33,7 +33,7 @@ This project analyzes a **multi-channel advertising dataset** to evaluate the pe
 | **Total_Spend** | Total advertising spend (sum of all channels) |
 | **ROI** | Return on Investment (efficiency ratio) |
 
-📦 **Dataset size:** 300 rows × 9 columns (each row = one campaign)  
+ **Dataset size:** 300 rows × 9 columns (each row = one campaign)  
 The dataset captures **spend allocation and outcomes** across multiple advertising channels to assess marketing efficiency.
 
 ---
@@ -43,7 +43,7 @@ The dataset captures **spend allocation and outcomes** across multiple advertisi
 
 
 
-## 📈 Executive Summary
+##  Executive Summary
 
 This analysis visualizes and compares **advertising spend, sales, and ROI** to uncover key insights into **marketing efficiency and optimization**.
 
@@ -55,32 +55,32 @@ This analysis visualizes and compares **advertising spend, sales, and ROI** to u
 
 ---
 
-## 📊 Insights Deep Dive
+##  Insights Deep Dive
 
-### 1️⃣ Total Spend by Channel
-💡 **Affiliate Marketing** and **Social Media** received the largest investment.  
+### 1. Total Spend by Channel
+ **Affiliate Marketing** and **Social Media** received the largest investment.  
 Spending patterns show that digital channels dominate over traditional media.
 
 ---
 
-### 2️⃣ ROI by Channel
-- 🥇 **Affiliate Marketing** achieved the **highest ROI (2.84)** — the most efficient channel.  
-- 💪 **Influencer Marketing** and **Google Ads** also delivered strong returns.  
-- ⚠️ **TV** and **Billboards** had lower ROI, indicating areas to optimize or reduce.
+### 2. ROI by Channel
+-  **Affiliate Marketing** achieved the **highest ROI (2.84)** — the most efficient channel.  
+- **Influencer Marketing** and **Google Ads** also delivered strong returns.  
+- **TV** and **Billboards** had lower ROI, indicating areas to optimize or reduce.
 
 ---
 
-### 3️⃣ Product Sold vs. Total Spend
-📉 Moderate ad spend levels correlated with **strong product movement**, while higher spend showed **diminishing returns**, suggesting the need for smarter, not bigger, budgets.
+### 3. Product Sold vs. Total Spend
+ Moderate ad spend levels correlated with **strong product movement**, while higher spend showed **diminishing returns**, suggesting the need for smarter, not bigger, budgets.
 
 ---
 
-### 4️⃣ ROI Trend by Total Spend
+### 4. ROI Trend by Total Spend
 ROI tends to **decline as total spend increases**, reinforcing the importance of budget balance and continuous performance tracking.
 
 ---
 
-### 5️⃣ KPI Overview
+### 5. KPI Overview
 
 | Metric | Value |
 |--------|-------:|
@@ -91,17 +91,17 @@ ROI tends to **decline as total spend increases**, reinforcing the importance of
 
 ---
 
-## 💡 Recommendations
+##  Recommendations
 
-✅ **Reinvest in high-performing channels** like *Affiliate* and *Influencer Marketing*.  
-⚙️ **Optimize or reallocate** budgets from underperformers (TV, Billboards).  
-🎯 **Set ROI-based campaign goals** — aim for ROI > 2.5.  
-🧪 **Run A/B tests** on ad creatives and targeting for Google & Social.  
-📅 **Monitor ROI monthly** in Tableau to make agile marketing decisions.
+ **Reinvest in high-performing channels** like *Affiliate* and *Influencer Marketing*.  
+ **Optimize or reallocate** budgets from underperformers (TV, Billboards).  
+ **Set ROI-based campaign goals** — aim for ROI > 2.5.  
+ **Run A/B tests** on ad creatives and targeting for Google & Social.  
+ **Monitor ROI monthly** in Tableau to make agile marketing decisions.
 
 ---
 
-## 🛠️ Technical Workflow
+##  Technical Workflow
 
 1. **Excel** – Cleaned and structured raw advertising data.  
 2. **Tableau** – Built 5 key visuals:
@@ -114,22 +114,20 @@ ROI tends to **decline as total spend increases**, reinforcing the importance of
 
 ---
 
-## 🌐 Dashboard Access
+## Dashboard Access
 
-📊 **View Live Tableau Dashboard:**  
-[👉 Advertising Performance Dashboard (Tableau Public)](https://public.tableau.com/authoring/Advertising_17598611693670/Sheet3/Dashboard%201#3)
+ **View Live Tableau Dashboard:**  
+[Advertising Performance Dashboard (Tableau Public)](https://public.tableau.com/authoring/Advertising_17598611693670/Sheet3/Dashboard%201#3)
 
 ---
 
-## 👤 Author
+##  Author
 
 **Zaher Ahmed**  
-📍 Data Analyst | Excel | SQL | Tableau | Visualization  
-🔗 [LinkedIn](https://www.linkedin.com/in/zaher-ahmed-777506199/) | [Portfolio](https://public.tableau.com/app/profile/zaher.ahmed/vizzes)
+ Data Analyst | Excel | SQL | Tableau | Visualization  
+ [LinkedIn](https://www.linkedin.com/in/zaher-ahmed-777506199/) | [Portfolio](https://public.tableau.com/app/profile/zaher.ahmed/vizzes)
 
----
 
-> *“Data doesn’t drive decisions — clarity does. This dashboard helps teams visualize performance to invest smarter.”* 💬
 
 
 
